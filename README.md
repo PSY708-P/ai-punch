@@ -2,7 +2,7 @@
 
 스트레스 해소용 1인칭 로우폴리 3D 타격 웹게임입니다. 심심해서 만든 거니까 가볍게 즐겨 주세요!
 
-▶ 플레이: https://psy708-p.github.io/claude-punch/
+▶ 플레이: https://psy708-p.github.io/ai-punch/
 
 `index.html` 하나로 동작합니다(인터넷 연결 불필요).
 
